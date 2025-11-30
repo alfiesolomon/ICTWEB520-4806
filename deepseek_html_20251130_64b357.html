@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills Assessment Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Skills Assessment</h1>
+            <p>Test your knowledge and track your progress</p>
+        </header>
+
+        <div class="assessment-container">
+            <!-- User Info Section -->
+            <div class="user-info" id="userInfo">
+                <h2>Welcome!</h2>
+                <input type="text" id="userName" placeholder="Enter your name" required>
+                <button onclick="startAssessment()">Start Assessment</button>
+            </div>
+
+            <!-- Assessment Section -->
+            <div class="assessment" id="assessment" style="display: none;">
+                <div class="progress-bar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                
+                <div class="question-container" id="questionContainer">
+                    <!-- Questions will be dynamically inserted here -->
+                </div>
+                
+                <div class="navigation">
+                    <button id="prevBtn" onclick="previousQuestion()">Previous</button>
+                    <button id="nextBtn" onclick="nextQuestion()">Next</button>
+                    <button id="submitBtn" onclick="submitAssessment()" style="display: none;">Submit</button>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results" id="results" style="display: none;">
+                <h2>Assessment Results</h2>
+                <div id="scoreDisplay"></div>
+                <div id="feedback"></div>
+                <button onclick="restartAssessment()">Take Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
